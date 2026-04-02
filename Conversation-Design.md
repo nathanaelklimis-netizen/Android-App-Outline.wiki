@@ -2,71 +2,50 @@
 
 ## Purpose
 
-This page explains how Google’s conversation design ideas relate to GearCheck, even though my app is currently focused on touch-based Android screens. I also show how these concepts could guide a future voice or Assistant integration.
+This page explains how Google’s conversation design guidance applies to GearCheck and how those topics support better app design, even if GearCheck is currently focused on touch-based Android interaction.
 
-## Key Conversation Design Topics
+## Google Conversation Design Topics
 
-Google’s conversation design resources highlight several main topics (Google, 2024):
-
-- **Requirements** – understand user goals and constraints.
-- **Persona** – define the “voice” of the app.
-- **Sample dialogs** – write example conversations to test flows.
-- **Process** – design, prototype, test, and refine.
-- **Style and prompts** – keep language clear and consistent.
-- **Error handling** – help users recover when things go wrong.
-
-All of these can be applied conceptually to GearCheck.
-
-## Applying These Ideas to GearCheck
+Google’s conversation design site introduces several important topics that help shape app experiences.
 
 ### Requirements
-For GearCheck, the main conversational requirement is simple: help users confirm if they are ready to go. Any prompts or messages should support that goal (for example, “You still have 3 critical items incomplete.”).
+Requirements define the user problem, context, and goals before design begins. For GearCheck, the core requirement is helping users confirm that all critical gear is packed before departure.
 
 ### Persona
-If GearCheck had a voice or Assistant integration, its persona would be:
+A persona gives the system a consistent tone and behavior. If GearCheck later supports voice interaction, its persona should be professional, direct, calm, and focused on readiness.
 
-- Professional and calm.
-- Direct and concise.
-- Focused on safety and readiness.
+### Sample Dialogs
+Sample dialogs are example conversations used to explore how users might interact with the system. For GearCheck, sample dialogs could include prompts like “Start my deployment checklist” or “What items are still incomplete?”
 
-This matches the target users (military, athletes, travelers, professionals).
+### Scale Your Design
+This topic focuses on keeping the experience consistent across spoken prompts, display prompts, and other interaction surfaces. In GearCheck, this means the wording shown on screen should match the meaning of any future spoken guidance or confirmations.
 
-### Sample Dialogs (Future Use)
-Example GearCheck voice interactions could be:
+### Style Guide
+The style guide helps keep prompts concise, conversational, and clear. For GearCheck, instructions should be short, direct, and easy to understand.
 
-- User: “Start my deployment checklist.”
-- GearCheck: “You have 15 items. Let’s begin with safety gear. First item: helmet. Is it packed?”
+### Conversational Components
+Conversational components include prompts, confirmations, follow-up questions, help messages, and display prompts. These are useful even in a touch-based app because they help structure messages and status updates consistently.
 
-Writing examples like this (even if I do not implement them yet) helps me think through how the app should guide users.
-
-### Style and Prompts
-Prompts in GearCheck should be:
-
-- Short (“Next item: radio batteries.”).
-- Action-oriented (“Mark complete?”).
-- Clear about status (“Checklist complete. All required items are packed.”).
+### Visual Components
+Google also emphasizes cards, lists, and other visual components that support understanding. GearCheck already depends heavily on visual checklist structure, categories, and completion status.
 
 ### Error Handling
-If something goes wrong (like a failed sync or unclear input), GearCheck should:
+Error handling is important because one poor interaction can damage user trust. GearCheck should give clear recovery guidance if sync fails, if data is incomplete, or if a checklist does not load properly.
 
-- Explain what happened in simple terms.
-- Offer a next step (e.g., “Check your connection and try again.”).
-- Avoid technical jargon that confuses users.
+## Applying These Topics to GearCheck
 
-## Why This Matters Now
+These conversation design topics improve GearCheck by making the app more structured, more understandable, and more user-centered. Even without voice integration, they help guide the writing of labels, confirmations, prompts, and system messages. They also support future possibilities such as Assistant-based checklist guidance.
 
-Even before adding any voice features, thinking like a conversation designer helps me:
+## Why Conversation Design Matters in App Design
 
-- Write better labels and messages.
-- Plan clearer flows from one screen to the next.
-- Keep the user’s mental model in mind.
-
-If I decide to integrate Google Assistant or Interactive Canvas later, this foundation will make that transition easier.
+Conversation design matters because it helps developers think about clarity, intent, flow, and recovery. These same principles improve both voice interfaces and standard mobile interfaces.
 
 ## References
 
 Google. (2024). *Google Assistant: Conversation design*. https://designguidelines.withgoogle.com/conversation/
 
-Google for Developers. (2024). *Write sample dialogs*. https://developers.google.com/assistant/conversation-design/write-sample-dialogs
+Google for Developers. (2024). *Assistant - Conversation Design*. https://developers.google.com/assistant/conversation-design/welcome
 
-Google for Developers. (2024). *Error handling*. https://developers.google.com/assistant/conversation-design/errors
+Google for Developers. (2024). *Assistant - Conversation Design | Conversational components overview*. https://developers.google.com/assistant/conversation-design/conversational-components-overview
+
+Google for Developers. (2024). *Assistant - Conversation Design | Scale your design*. https://developers.google.com/assistant/conversation-design/scale-your-design
