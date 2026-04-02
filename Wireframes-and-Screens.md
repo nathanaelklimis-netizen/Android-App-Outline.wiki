@@ -60,6 +60,8 @@ A typical user flow through these screens looks like this:
 
 This flow is intentionally simple. It aligns with the design readings that encourage minimizing unnecessary steps and focusing on the primary task (Brown, 2011; Hoober & Berkman, 2012).
 
+These wireframes also connect to the app design, conversation design, and architecture planning by showing where prompts, confirmations, checklist status, and final readiness verification appear in the user flow.
+
 ## How Wireframes Support the Business Problem
 
 By sketching wireframes first, I can verify that:
