@@ -50,6 +50,12 @@ Cloud resources should be chosen carefully so the app remains practical and effi
 
 Strong architecture and infrastructure help GearCheck remain reliable, secure, and scalable. These technical decisions support the app’s core purpose by ensuring that users can trust the system to store, sync, and retrieve readiness information when it is needed.
 
+## Key Takeaways
+
+- GearCheck uses a layered architecture inspired by the Interactive Canvas example.
+- Firebase and cloud services support scalability, reliability, and multi-device access.
+- Cognizant’s infrastructure principles guide how GearCheck prepares for growth and handles failures.
+
 ## References
 
 Build an Interactive Canvas Action for Google Assistant with Actions Builder. (2024). *Google Codelabs*. https://developers.google.com/assistant/interactivecanvas/sample-walkthrough
