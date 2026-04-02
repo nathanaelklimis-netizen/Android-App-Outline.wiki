@@ -1,38 +1,72 @@
 # Conversation Design
 
-## Overview
+## Purpose
 
-Conversation design is the process of planning how users interact with an app through natural language, prompts, responses, and guided flows. Although GearCheck is primarily an Android checklist application, Google’s conversation design principles are still valuable because they help structure user interactions in a clear, predictable, and user-centered way. These principles also support future expansion into voice-assisted features.
+This page explains how Google’s conversation design ideas relate to GearCheck, even though my app is currently focused on touch-based Android screens. I also show how these concepts could guide a future voice or Assistant integration.
 
-## Google Conversation Design Topics
+## Key Conversation Design Topics
 
-Google’s conversation design guidance introduces several major topics that influence app design and multimodal experiences.
+Google’s conversation design resources highlight several main topics (Google, 2024):
+
+- **Requirements** – understand user goals and constraints.
+- **Persona** – define the “voice” of the app.
+- **Sample dialogs** – write example conversations to test flows.
+- **Process** – design, prototype, test, and refine.
+- **Style and prompts** – keep language clear and consistent.
+- **Error handling** – help users recover when things go wrong.
+
+All of these can be applied conceptually to GearCheck.
+
+## Applying These Ideas to GearCheck
 
 ### Requirements
-Requirements define what the app must do, who it serves, and what problems it solves. In GearCheck, the main requirement is helping users verify that they have packed all critical items before departure. Good requirements prevent unnecessary features and keep design focused on the business problem.
+For GearCheck, the main conversational requirement is simple: help users confirm if they are ready to go. Any prompts or messages should support that goal (for example, “You still have 3 critical items incomplete.”).
 
 ### Persona
-A persona helps shape tone, style, and interaction behavior. If GearCheck later includes Assistant-based or voice-supported features, its persona should be professional, direct, calm, and efficient to reflect the needs of military, travel, and readiness-focused users.
+If GearCheck had a voice or Assistant integration, its persona would be:
 
-### Sample Dialogs
-Sample dialogs are example interactions between the user and the system. These help designers predict how people may ask questions, what information they expect, and where misunderstandings may occur. For GearCheck, sample dialogs could include prompts such as “Start my deployment checklist,” “What am I missing?” or “Mark communications gear complete.”
+- Professional and calm.
+- Direct and concise.
+- Focused on safety and readiness.
 
-### Design Process
-The design process is iterative. Google recommends identifying user goals, creating conversation examples, prototyping, testing, and refining. GearCheck follows the same logic in its screen design and would benefit from that same process if voice features are added in the future.
+This matches the target users (military, athletes, travelers, professionals).
 
-### Style Guide
-A style guide keeps interactions consistent. In a conversational system, this includes tone, word choice, prompt length, and response clarity. For GearCheck, instructions should remain short, practical, and action-oriented so users can move quickly through checklist steps.
+### Sample Dialogs (Future Use)
+Example GearCheck voice interactions could be:
 
-### Conversational Components
-Conversational components are the building blocks of interaction, such as prompts, confirmations, help messages, and follow-up questions. These components help structure user flows. In GearCheck, even non-voice screens can apply this idea by making prompts and confirmations clear and consistent.
+- User: “Start my deployment checklist.”
+- GearCheck: “You have 15 items. Let’s begin with safety gear. First item: helmet. Is it packed?”
+
+Writing examples like this (even if I do not implement them yet) helps me think through how the app should guide users.
+
+### Style and Prompts
+Prompts in GearCheck should be:
+
+- Short (“Next item: radio batteries.”).
+- Action-oriented (“Mark complete?”).
+- Clear about status (“Checklist complete. All required items are packed.”).
 
 ### Error Handling
-Error handling is essential in conversation design because users do not always respond exactly as expected. Google emphasizes that error prompts should help users recover and continue the task. In GearCheck, good error handling would include clear messages when a checklist does not load, sync fails, or user input is incomplete.
+If something goes wrong (like a failed sync or unclear input), GearCheck should:
 
-## Applying Conversation Design to GearCheck
+- Explain what happened in simple terms.
+- Offer a next step (e.g., “Check your connection and try again.”).
+- Avoid technical jargon that confuses users.
 
-Conversation design can improve GearCheck by making the app’s interactions clearer and more structured. Even if users interact through touch instead of voice, they still benefit from concise prompts, predictable flows, and helpful confirmations.
+## Why This Matters Now
 
-Examples of possible GearCheck conversation-style prompts include:
-- “Start pre-departure checklist.”
-- “You still have three 
+Even before adding any voice features, thinking like a conversation designer helps me:
+
+- Write better labels and messages.
+- Plan clearer flows from one screen to the next.
+- Keep the user’s mental model in mind.
+
+If I decide to integrate Google Assistant or Interactive Canvas later, this foundation will make that transition easier.
+
+## References
+
+Google. (2024). *Google Assistant: Conversation design*. https://designguidelines.withgoogle.com/conversation/
+
+Google for Developers. (2024). *Write sample dialogs*. https://developers.google.com/assistant/conversation-design/write-sample-dialogs
+
+Google for Developers. (2024). *Error handling*. https://developers.google.com/assistant/conversation-design/errors
