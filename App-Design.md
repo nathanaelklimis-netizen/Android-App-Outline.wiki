@@ -32,6 +32,12 @@ Understanding app design is important because the design directly determines whe
 
 For GearCheck, app design is what connects the business problem to the final solution. It ensures the app is not only technically functional but also practical for users who depend on clear and efficient gear verification.
 
+## Key Takeaways
+
+- App design connects GearCheck’s business problem to a usable solution.
+- Concepts from the Mockplus guide and Android UI principles ensure the app is clear and accessible.
+- Understanding who, what, when, where, how, and why helps design GearCheck for real-world readiness scenarios.
+
 ## References
 
 Hoober, S., & Berkman, E. (2012). *Designing mobile interfaces: Patterns for interaction design*. O’Reilly Media.
