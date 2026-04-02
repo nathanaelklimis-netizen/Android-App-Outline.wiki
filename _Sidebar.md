@@ -3,20 +3,20 @@
 **Planning and design documentation:**
 
 ****Start Here****
-- [Home](Home)
-- [Project Outline](Project-Outline)
+1. [Home](Home)
+2. [Project Outline](Project-Outline)
 
 ****Design****
-- [Project Overview](Project-Overview)
-- [App Design](App-Design)
-- [Conversation Design](Conversation-Design)
+1. [Project Overview](Project-Overview)
+2. [App Design](App-Design)
+3. [Conversation Design](Conversation-Design)
 
 ****Technical Planning****
-- [Architecture and Infrastructure](Architecture-and-Infrastructure)
-- [Wireframes and Screens](Wireframes-and-Screens)
+1. [Architecture and Infrastructure](Architecture-and-Infrastructure)
+2. [Wireframes and Screens](Wireframes-and-Screens)
 
 ****Project Support****
-- [References](References)
+1. [References](References)
 
 ****Project Discussion****
-- [Feedback](Feedback)
+1. [Feedback](Feedback)
