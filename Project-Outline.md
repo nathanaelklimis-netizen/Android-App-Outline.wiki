@@ -1,3 +1,6 @@
+# Project Outline
+
+This page summarizes the GearCheck project’s description, problem, platform, functionality, and planned screens.
 # TaskTrackr – Android App Project Outline
 
 ## Project description
