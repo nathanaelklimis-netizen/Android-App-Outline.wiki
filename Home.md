@@ -9,6 +9,10 @@ Welcome to the GearCheck project Wiki. GearCheck is an Android application desig
 - Review [Architecture and Infrastructure](Architecture-and-Infrastructure) for the technical plan.
 - Check [Wireframes and Screens](Wireframes-and-Screens) to see the planned UI.
 
+## Project Repository (GearCheck)
+
+- [GearCheckApp Repository](https://github.com/nathanaelklimis-netizen/GearCheckApp)
+
 ## Quick Links
 
 - [Project Outline](Project-Outline)
