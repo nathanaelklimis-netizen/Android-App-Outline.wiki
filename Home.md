@@ -10,6 +10,7 @@ Welcome to the GearCheck project Wiki. GearCheck is an Android application desig
 - [Architecture and Infrastructure](Architecture-and-Infrastructure)
 - [Wireframes and Screens](Wireframes-and-Screens)
 - [References](References)
+- [Feedback](Feedback)
 
 ## Assignment Alignment
 
