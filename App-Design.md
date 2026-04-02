@@ -1,39 +1,60 @@
 # App Design
 
-## Overview
+## Purpose
 
-App design is a critical part of Android development because it determines how effectively users can interact with the application in real-world situations. For GearCheck, design is not only about visual appearance; it is about helping users quickly verify critical equipment before departure in a way that is simple, reliable, and easy to understand. A well-designed interface supports readiness, reduces errors, and improves user confidence.
+This page explains how app design concepts from course readings and online resources apply directly to GearCheck. The focus is on why design matters, how it supports the GearCheck business problem, and what specific UI ideas I plan to use.
 
-## Why App Design Matters
+## Why Design Matters for GearCheck
 
-Effective Android app design turns a good idea into a usable and dependable product. According to Mockplus, Android UI design should focus on consistency, accessibility, responsive layout, and clear visual structure so that users can complete tasks efficiently. These principles are especially important for GearCheck because its users may be under time pressure and working in distracting or high-stakes environments.
+GearCheck exists to solve a practical problem: people forget or fail to verify important gear before departure. If the app is confusing, slow, or visually cluttered, users will not trust it and will go back to paper lists or memory. Good design is essential because it:
 
-If GearCheck is poorly designed, users may overlook missing items, misunderstand checklist status, or return to handwritten notes and memory-based routines. Strong app design helps prevent those failures by making actions obvious, reducing confusion, and presenting information in a clear sequence.
+- Reduces cognitive load when users are under time pressure.
+- Makes checklists fast to understand and update.
+- Helps prevent missed items by presenting status clearly.
 
-## Core UI Design Concepts Applied to GearCheck
+The Mockplus Android app design guide emphasizes using consistent layouts, clear typography, and accessible color contrast so interfaces are easy to scan and interact with (Mockplus, n.d.). That is exactly what GearCheck needs.
 
-### Material Design
-Material Design provides standard Android components, layouts, and motion patterns that make an app feel familiar and easier to use. GearCheck benefits from Material Design because users can quickly understand navigation, buttons, lists, and action flows without needing to learn a completely new system.
+## Key UI Design Concepts I Will Apply
 
-### Accessibility
-Accessibility includes clear contrast, readable text, consistent spacing, and touch targets large enough for quick interaction. GearCheck must remain usable in low-light environments, outdoor settings, and busy situations, so accessibility directly supports the app’s practical value.
+### Material Design Patterns
+I plan to use Material Design as the base for GearCheck’s interface. This includes:
+
+- A simple app bar and consistent navigation.
+- Familiar buttons and list styles.
+- Clear hierarchy for headings, items, and actions.
+
+Using standard patterns means users do not have to “learn” the app. They can focus on checking gear.
+
+### Accessibility and Readability
+The readings stress that text should be readable and contrast must be strong enough for all users, including in poor lighting (Hoober & Berkman, 2012). For GearCheck, this means:
+
+- Larger, legible text sizes.
+- High-contrast colors for completed vs. incomplete items.
+- Touch targets large enough to tap quickly.
+
+This is important because users may be working outside, at night, or in busy environments.
 
 ### Responsive Layouts
-Android devices vary in screen size and resolution, so responsive layouts are necessary to keep checklist items, buttons, and category labels readable across phones and tablets. Designing with flexibility helps GearCheck maintain usability across different operational contexts.
+Android runs on many screen sizes. I will design GearCheck so that:
 
-### User-Centered Design
-User-centered design focuses on what the user needs to accomplish, not simply what the developer wants to build. In GearCheck, the user’s main goal is to confirm readiness with minimal friction. This means the design should emphasize quick checklist review, clear item status, and easy reset or reuse of checklist templates.
+- Lists and buttons scale properly on small and large screens.
+- Important actions (like “Start checklist” or “Complete”) stay easy to reach.
+- Layouts stay simple and avoid horizontal scrolling.
 
-## The Who, What, When, Where, How, and Why of App Design
+Designing responsively helps keep the app usable on whatever device users have available.
 
-### Who
-The main users of GearCheck are military personnel, athletes, travelers, and professionals who rely on organized gear preparation. These users need a simple system that reduces mental workload and supports accurate equipment verification.
+## How This Supports the Business Problem
 
-### What
-What is being designed includes the Android interface, checklist structure, category organization, confirmation steps, and quality-control features such as signature blocks. The design also includes how users move from one screen to another and how the app communicates status.
+All of these design choices tie back to the original GearCheck problem:
 
-### When
-Design decisions should be made early in development and refined through testing. Wireframes and prototypes help identify usability issues before coding becomes too complex or costly to change.
+- Clear UI → users can see what is missing at a glance.
+- Accessible text and contrast → users can safely use the app in different conditions.
+- Familiar patterns → users can adopt the app quickly without extra training.
 
-### Where
-GearCheck will be used in real-world environments such as training areas, travel points, locker rooms, and workplaces. These conditions require a design that remains readable 
+In short, app design is not separate from the business problem; it is one of the main ways GearCheck solves it.
+
+## References
+
+Hoober, S., & Berkman, E. (2012). *Designing mobile interfaces: Patterns for interaction design*. O’Reilly Media.
+
+Mockplus. (n.d.). *The beginner’s guide to Android app design*. https://www.mockplus.com/blog/post/android-app-design
