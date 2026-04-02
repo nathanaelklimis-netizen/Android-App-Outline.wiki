@@ -1,5 +1,4 @@
-## ![GearCheck logo](https://github.com/user-attachments/assets/7262a590-5e3e-4868-bb1c-3cad759cabd4) GearCheck Wiki
-
+## GearCheck Wiki
 
 
 **Planning and design documentation:**
