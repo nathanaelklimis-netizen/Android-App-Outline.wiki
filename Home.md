@@ -1,9 +1,7 @@
 # GearCheck – App Development and Design
-## Wiki Pages
-
-- [App Design](App-Design)
-- [Conversation Design](Conversation-Design)
-- [Infrastructure](Infrastructure)
+## Wiki
+For the full project documentation, design notes, and app development analysis, see the  
+[Project Wiki](../../wiki/Home)
 
 Welcome to the GearCheck project Wiki. This page documents the app’s business problem, design approach, and architecture.
 
