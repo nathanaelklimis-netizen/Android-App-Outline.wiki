@@ -1,58 +1,76 @@
 # Wireframes and Screens
 
-## Overview
+## Purpose
 
-Wireframes are an important planning tool in Android app development because they show how screens are organized before coding begins. They help developers think through layout, navigation, user flow, and usability issues early in the process. For GearCheck, wireframes help ensure that the app remains clear, efficient, and easy to use for people who need to confirm readiness quickly.
+This page describes the main GearCheck screens and how I am using wireframes to plan them. The goal is to show how the UI layout supports the app’s business problem and the design principles from my readings.
 
-## Why Wireframes Matter
+## Why I Use Wireframes
 
-Wireframes provide a visual structure for the app before technical implementation. This helps reduce costly design changes later in development and allows the developer to focus on user experience first. Since GearCheck is designed for situations where forgotten gear can create delays, costs, or safety risks, planning the interface early is especially important.
+Wireframes let me:
 
-Wireframes also help connect design ideas to actual screens in Android development. Each wireframe can represent an activity, fragment, or composable screen that will later be implemented in Kotlin.
+- Plan screen structure before writing code.
+- Think through navigation and user flows.
+- Catch usability problems early, when changes are cheap.
+
+For GearCheck, this is important because the app must work well when users are busy or under time pressure. Wireframes help me focus on what users see first and how many steps it takes to complete a checklist.
 
 ## Planned Screens
 
-### Home Screen
-The Home screen will display active checklists, recent checklist activity, and readiness status. This screen should quickly show the user which checklist needs attention and provide easy access to start or continue a gear check.
+### 1. Home Screen
+**Purpose:** Give a quick overview of checklists and readiness.
 
-### Checklist Screen
-The Checklist screen will display items grouped by category, such as clothing, communications gear, safety equipment, or mission-specific items. Users will be able to mark items complete or incomplete and view overall progress.
+- Shows a list of saved checklists.
+- Highlights which checklists are active or recently used.
+- Provides actions like “Start checklist” or “Create new checklist.”
 
-### Add/Edit Checklist Screen
-This screen will allow users to create a new checklist or update an existing one. Users should be able to add checklist names, organize categories, and identify required items.
+### 2. Checklist Screen
+**Purpose:** Let users work through items efficiently.
 
-### Signature/Confirmation Screen
-The confirmation screen will capture a signature block or confirmation action for quality control. This supports accountability and creates a record that can be stored in the cloud for later review.
+- Lists items grouped by category (e.g., clothing, communications, safety).
+- Includes checkboxes or toggles to mark items complete.
+- Shows progress (for example, “12 of 15 items complete”).
 
-### Settings/About Screen
-This optional screen will contain app preferences, support information, and details about the application. It may also support notification settings or future account options.
+### 3. Add/Edit Checklist Screen
+**Purpose:** Build and maintain reusable templates.
+
+- Allows creating a new checklist or editing an existing one.
+- Supports adding, removing, or reordering items.
+- May allow marking certain items as “required.”
+
+### 4. Signature/Confirmation Screen
+**Purpose:** Capture final readiness confirmation.
+
+- Allows the user (or a supervisor) to sign off on a completed checklist.
+- Stores the record for future reference.
+- Supports quality control and accountability.
+
+### 5. Settings/About Screen (Optional)
+**Purpose:** Hold app information and preferences.
+
+- Basic app info.
+- Possibly notification or sync settings in later versions.
 
 ## Navigation Flow
 
-The planned navigation flow for GearCheck is:
+A typical user flow through these screens looks like this:
 
-1. User opens the Home screen.
-2. User selects an existing checklist or creates a new one.
-3. User completes items in the Checklist screen.
-4. User reviews progress and confirms readiness.
-5. User signs or confirms completion on the Signature screen.
-6. The app saves the record for future access.
+1. Open app → **Home Screen**.
+2. Select a checklist → **Checklist Screen**.
+3. Mark items complete.
+4. When all required items are done → **Signature Screen**.
+5. Save and return to **Home Screen**.
 
-This sequence supports a simple and practical user journey centered on readiness verification.
+This flow is intentionally simple. It aligns with the design readings that encourage minimizing unnecessary steps and focusing on the primary task (Brown, 2011; Hoober & Berkman, 2012).
 
-## Design Priorities for Screens
+## How Wireframes Support the Business Problem
 
-The screens should reflect the following priorities:
-- Clear layout and minimal clutter
-- Fast access to required actions
-- Readable text and high contrast
-- Logical grouping of checklist items
-- Easy reset and reuse of checklist templates
-- Strong visual feedback for completion status
+By sketching wireframes first, I can verify that:
 
-## Role of Wireframes in GearCheck
+- The most important actions are easy to find.
+- Users can see what is missing without extra taps.
+- The app supports quick pre-departure checks.
 
-Wireframes help GearCheck stay aligned with its business purpose. They make it easier to validate whether the app’s screens actually support the user’s task of verifying equipment before departure. As development continues, these wireframes can be refined into prototypes and later translated into production-ready Android screens.
+This keeps GearCheck aligned with its core mission: helping users avoid forgotten gear and be ready to go.
 
 ## References
 
