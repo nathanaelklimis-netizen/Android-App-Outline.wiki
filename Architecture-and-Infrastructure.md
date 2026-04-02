@@ -1,54 +1,67 @@
 # Architecture and Infrastructure
 
-## Overview
+## Purpose
 
-GearCheck requires a technical structure that supports a clean user interface, reliable data handling, and future scalability. Architecture and infrastructure matter because they determine how well the app performs, how securely it stores data, and how easily it can grow over time.
+This page summarizes how the GearCheck app is structured technically and how digital infrastructure concepts from the readings influence my design choices. The goal is to connect the UI and business problem to a solid backend and architecture.
 
-## Interactive Canvas Example
+## High-Level Architecture
 
-The Interactive Canvas sample walkthrough demonstrates an architecture built around three major components:
-- a web app for visual rendering and interface logic,
-- a Conversational Action for handling intents and scenes,
-- and a webhook for managing logic and state changes.
+GearCheck can be thought of in three main layers:
 
-This structure is useful because it separates presentation, interaction flow, and backend logic. Although GearCheck is primarily an Android app, the same concept applies. The mobile interface should remain focused on what users see and do, while backend services handle data storage, business rules, and synchronization.
+1. **UI layer (Android app)**  
+   - Screens for viewing and managing checklists.  
+   - Input fields, buttons, and lists for marking items complete.  
 
-## Applying Architecture Concepts to GearCheck
+2. **Logic layer**  
+   - Rules for required vs. optional items.  
+   - Logic for when a checklist is considered “complete.”  
+   - Reset and reuse behavior for templates.  
 
-For GearCheck, the architecture can be understood in three layers:
+3. **Data layer (Firebase / cloud)**  
+   - Storage for checklists, items, and signatures.  
+   - Possible authentication and multi-device sync.
 
-### User Interface Layer
-This includes the Android screens, checklist views, category filters, confirmation screens, and signature blocks. The UI layer is responsible for presenting information clearly and supporting efficient user interaction.
+This separation is similar to the structure shown in the Interactive Canvas sample, where the visual interface, conversational flow, and backend logic are separated into different components (Build an Interactive Canvas Action for Google Assistant, 2024).
 
-### Logic Layer
-The logic layer handles checklist rules, such as required versus optional items, checklist completion status, reset behavior, and validation. This layer ensures the app behaves consistently and supports the business problem it was designed to solve.
+## Lessons from the Interactive Canvas Example
 
-### Data Layer
-The data layer stores checklist templates, item completion states, user records, and signature confirmations. Firebase is a practical choice because it supports cloud synchronization, scalability, and persistent storage across devices.
+The Snow Pal example shows:
 
-## Infrastructure Considerations
+- A **web app** controls visuals and UI logic.
+- A **Conversational Action** manages user intents and scenes.
+- A **webhook** runs the main game logic and state transitions.
 
-Cognizant’s digital infrastructure guidance highlights several principles that are relevant to GearCheck.
+For GearCheck, I am applying the same idea conceptually:
 
-### Scalability
-The app should be able to support more users, more checklists, and more stored records over time without major redesign. Cloud-based backend services help GearCheck grow as usage increases.
+- Android app = visual/checklist UI.
+- Future Assistant integration = interpreting voice commands and scenes.
+- Firebase / backend = rules and data storage behind the scenes.
 
-### Security
-Checklist data, readiness records, and user accounts must be protected through secure authentication, controlled access, and safe storage. Security is especially important if GearCheck is used in professional or mission-related environments.
+Even if I do not implement all parts now, this model helps me design GearCheck with clear responsibilities.
 
-### Reliability
-Users need confidence that checklist data will save properly and remain available across devices. A reliable backend reduces the risk of lost records or failed sync attempts.
+## Digital Infrastructure Considerations
 
-### Integration
-A strong infrastructure makes future integrations possible, such as linking with inventory systems, training systems, or external data sources.
+Cognizant’s digital infrastructure white paper highlights several areas that matter for GearCheck (Cognizant, 2020):
 
-### Observability
-Monitoring, logging, and performance tracking help developers identify problems early. Observability supports maintenance and helps ensure the app continues to work effectively in real-world conditions.
+- **Scalability** – The app should handle more users and checklists over time. Using Firebase and cloud services supports growth without major redesign.
+- **Security** – Readiness data and signatures should be stored securely, especially if used in professional or mission-related contexts.
+- **Reliability** – Users need to trust that their checklists will not disappear. Cloud storage and proper error handling help ensure stability.
+- **Observability** – Logging and monitoring (in a more advanced version) would help identify sync failures or performance issues.
 
-## Why Architecture and Infrastructure Matter
+These concepts reinforce the idea that app design is not just about screens; it is also about the systems that keep the app working behind the scenes.
 
-Strong app architecture and digital infrastructure ensure that GearCheck is not just well-designed on the surface, but dependable underneath. Good architecture supports usability, while good infrastructure supports scalability, reliability, and trust.
+## Connection Back to the Business Problem
+
+Good architecture and infrastructure ensure that GearCheck is:
+
+- Available when users need it.
+- Consistent across devices.
+- Capable of storing and retrieving readiness records reliably.
+
+This directly supports the business goal of preventing forgotten gear and improving readiness.
 
 ## References
 
-Build an Interactive Canvas Action for Google Assistant with Actions 
+Build an Interactive Canvas Action for Google Assistant with Actions Builder. (2024). *Google Codelabs*. https://developers.google.com/assistant/interactivecanvas/sample-walkthrough
+
+Cognizant. (2020). *10 key digital infrastructure considerations* [White paper]. https://www.cognizant.com/whitepapers/10-key-digital-infrastructure-considerations-codex3520.pdf
