@@ -1,8 +1,6 @@
 # Conversation Design
 
-## Purpose
-
-This page explains how Google’s conversation design guidance applies to GearCheck and how those topics support better app design, even if GearCheck is currently focused on touch-based Android interaction.
+This page applies Google’s conversation design topics to GearCheck and shows how they influence prompts, flows, and future voice features.
 
 ## Google Conversation Design Topics
 
