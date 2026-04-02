@@ -1,5 +1,7 @@
 ## GearCheck Wiki
 
+Android app planning and design documentation.
+
 **Start Here**
 - [Home](Home)
 - [Project Outline](Project-Outline)
