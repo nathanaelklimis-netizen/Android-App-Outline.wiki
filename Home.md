@@ -1,21 +1,16 @@
 # GearCheck Wiki
 
-Welcome to the GearCheck project Wiki. GearCheck is an Android application designed to help military personnel, athletes, travelers, and professionals avoid forgetting critical gear before departure. The app addresses a real-world readiness problem by replacing memory-based or disorganized preparation with structured, reusable, mobile-first checklists.
+Welcome to the GearCheck project Wiki. GearCheck is an Android application designed to help military personnel, athletes, travelers, and professionals avoid forgetting critical gear before departure. This Wiki documents the app’s project outline, design concepts, conversation design principles, architecture, infrastructure planning, and wireframe development.
 
 ## Wiki Navigation
 
 - [Project Outline](Project-Outline)
-- [Project Overview](Project-Overview)
 - [App Design](App-Design)
 - [Conversation Design](Conversation-Design)
 - [Architecture and Infrastructure](Architecture-and-Infrastructure)
 - [Wireframes and Screens](Wireframes-and-Screens)
 - [References](References)
 
-## Project Summary
+## Assignment Alignment
 
-GearCheck is an Extension innovation because it extends traditional checklist behavior into a scalable, cloud-enabled mobile application that improves readiness, efficiency, and safety. The app will use Android Studio with Kotlin for development and Firebase for cloud storage, synchronization, and future authentication support.
-
-## Purpose of the Wiki
-
-This Wiki documents the design, development, and planning process for GearCheck. It expands on the README by covering app design concepts, conversation design principles, Interactive Canvas examples, infrastructure considerations, and future wireframe planning.
+This Wiki applies concepts from Android app design, Google conversation design, Interactive Canvas, and digital infrastructure planning to the GearCheck project. It is organized to show how design principles, technical structure, and user-centered planning work together to support the business problem of improving gear readiness.
