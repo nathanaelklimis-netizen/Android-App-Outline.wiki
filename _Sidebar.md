@@ -1,22 +1,22 @@
 ## GearCheck Wiki
 
-Planning and design documentation:
+**Planning and design documentation:**
 
-**Start Here**
+****Start Here****
 - [Home](Home)
 - [Project Outline](Project-Outline)
 
-**Design**
+****Design****
 - [Project Overview](Project-Overview)
 - [App Design](App-Design)
 - [Conversation Design](Conversation-Design)
 
-**Technical Planning**
+****Technical Planning****
 - [Architecture and Infrastructure](Architecture-and-Infrastructure)
 - [Wireframes and Screens](Wireframes-and-Screens)
 
-**Project Support**
+****Project Support****
 - [References](References)
 
-**Project Discussion**
+****Project Discussion****
 - [Feedback](Feedback)
