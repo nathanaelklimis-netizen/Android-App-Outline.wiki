@@ -6,17 +6,15 @@ Planning and design documentation for the GearCheck Android app.
 - [Home](Home)
 - [Project Outline](Project-Outline)
 
-**Design**
+**Core Concepts**
 - [Project Overview](Project-Overview)
 - [App Design](App-Design)
 - [Conversation Design](Conversation-Design)
 
-**Technical Planning**
+**Build Plan**
 - [Architecture and Infrastructure](Architecture-and-Infrastructure)
 - [Wireframes and Screens](Wireframes-and-Screens)
 
-**Project Support**
+**Support**
 - [References](References)
-
-**Project Discussion**
 - [Feedback](Feedback)
