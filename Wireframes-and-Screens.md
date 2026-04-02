@@ -1,8 +1,6 @@
 # Wireframes and Screens
 
-## Purpose
-
-This page describes the main GearCheck screens and how I am using wireframes to plan them. The goal is to show how the UI layout supports the app’s business problem and the design principles from my readings.
+This page outlines the main GearCheck screens and explains how wireframes support clear, user-centered UI design.
 
 ## Why I Use Wireframes
 
