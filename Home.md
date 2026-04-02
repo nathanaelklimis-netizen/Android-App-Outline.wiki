@@ -154,3 +154,5 @@ Hyman, H. (2015). Exploring innovation in technology from the perspective of ent
 Shaistha Farheen. (2026). Android application development – An innovative step towards mobile technology. YourStory. https://yourstory.com/mystory/f1b102c527-android-application-de
 
 The beginner’s guide to Android app design. (n.d.). Mockplus. https://www.mockplus.com/blog/post/android-app-design
+
+Add GearCheck app development and design overview to Wiki
