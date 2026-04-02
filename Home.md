@@ -1,5 +1,7 @@
 # GearCheck – App Development and Design
-GearCheck – App Development and Design
+
+Welcome to the GearCheck project Wiki. This page documents the app’s business problem, design approach, and architecture.
+
 Overview
 GearCheck is an Android application that helps military personnel, athletes, travelers, and professionals avoid forgetting critical gear before departure. The core business problem is that people often rely on memory or scattered notes, which leads to wasted time, added costs, and potential safety risks when essential items are missed (Hyman, 2015). GearCheck addresses this by providing mobile‑first, reusable gear readiness checklists that can be synchronized across devices using Firebase and built with a clean, Material‑compliant UI in Kotlin (Shaistha Farheen, 2026).
 
