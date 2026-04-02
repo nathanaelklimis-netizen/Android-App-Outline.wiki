@@ -15,6 +15,10 @@ Planning and design documentation for the GearCheck Android app.
 - [Architecture and Infrastructure](Architecture-and-Infrastructure)
 - [Wireframes and Screens](Wireframes-and-Screens)
 
+**Repository**
+
+- [GearCheckApp – First Attempt](https://github.com/nathanaelklimis-netizen/GearCheckApp)
+
 **Support**
 - [References](References)
 - [Feedback](Feedback)
