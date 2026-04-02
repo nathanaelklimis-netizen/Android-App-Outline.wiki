@@ -1,4 +1,6 @@
-##  <img width="30" height="40" alt="GearCheck_Logo_New" src="https://github.com/user-attachments/assets/166a1434-e90e-4b0f-9942-ad452e2e5abc" /> GearCheck Wiki
+## ![GearCheck logo](https://github.com/user-attachments/assets/7262a590-5e3e-4868-bb1c-3cad759cabd4) GearCheck Wiki
+
+
 
 **Planning and design documentation:**
 
