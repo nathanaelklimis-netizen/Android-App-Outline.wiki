@@ -4,6 +4,7 @@ Welcome to the GearCheck project Wiki. GearCheck is an Android application desig
 
 ## Wiki Navigation
 
+- [Project Outline](Project-Outline)
 - [Project Overview](Project-Overview)
 - [App Design](App-Design)
 - [Conversation Design](Conversation-Design)
