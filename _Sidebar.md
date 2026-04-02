@@ -1,6 +1,6 @@
 ## GearCheck Wiki
 
-Android app planning and design documentation.
+Planning and design documentation:
 
 **Start Here**
 - [Home](Home)
