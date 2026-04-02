@@ -1,4 +1,4 @@
-## GearCheck Wiki
+## GearCheck Wiki ![alt](url)
 
 **Planning and design documentation:**
 
