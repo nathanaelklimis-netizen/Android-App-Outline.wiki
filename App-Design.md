@@ -1,8 +1,6 @@
 # App Design
 
-## Purpose
-
-This page explains why app design is an essential part of Android development and how the concepts from the Mockplus Android app design article and Google design guidance apply to GearCheck.
+This page explains how app design concepts from the course readings apply to GearCheck and why design is critical to solving the gear readiness problem.
 
 ## Why App Design Matters
 
