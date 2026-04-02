@@ -2,7 +2,7 @@
 
 Planning and design documentation for the GearCheck Android app.
 
-**Start Here**
+****Start Here****
 - [Home](Home)
 - [Project Outline](Project-Outline)
 
