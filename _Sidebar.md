@@ -1,6 +1,7 @@
 ## GearCheck Wiki
 
 - [Home](Home)
+- [Project Outline](Project-Outline)
 - [Project Overview](Project-Overview)
 - [App Design](App-Design)
 - [Conversation Design](Conversation-Design)
