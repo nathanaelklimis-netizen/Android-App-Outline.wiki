@@ -1,8 +1,6 @@
 # Architecture and Infrastructure
 
-## Purpose
-
-This page explains how the Interactive Canvas sample walkthrough and Cognizant’s digital infrastructure guidance apply to the technical planning for GearCheck.
+This page describes GearCheck’s technical structure and how the Interactive Canvas sample and Cognizant’s infrastructure guidance shape the backend plan.
 
 ## Interactive Canvas Example
 
