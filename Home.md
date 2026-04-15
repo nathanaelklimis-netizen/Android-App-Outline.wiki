@@ -1,83 +1,62 @@
 # GearCheck Wiki
 
-Welcome to the **GearCheck** project Wiki.  
-GearCheck is an Android application designed to help users avoid forgetting critical gear before departure through structured, reusable checklists.
+> Planning and design documentation for the **GearCheck** Android application.
+
+GearCheck helps users avoid forgetting critical gear before departure by using structured, reusable checklists.
 
 ---
 
-## What is GearCheck?
+## Quick Start
 
-GearCheck is a planning and checklist app focused on helping users prepare for departures more reliably.  
-This Wiki documents the app’s goals, design choices, technical planning, and supporting coursework.
+If you are new to the project, begin here:
 
----
-
-## Where to Start
-
-If you are new to the project, begin with these pages:
-
-- [[Project-Overview]] — a quick summary of the app, purpose, and audience
-- [[Project-Outline]] — the main planning page with features, scope, and requirements
+1. [[Project-Overview]]
+2. [[Project-Outline]]
+3. [[Local-vs-Cloud-App-Development]]
 
 ---
 
-## Strategy
+## Explore the Wiki
 
-These pages explain the app’s broader direction and decision-making context:
+### Project Foundation
+- [[Project-Overview]] — app purpose, audience, and value
+- [[Project-Outline]] — scope, features, and requirements
+- [[Local-vs-Cloud-App-Development]] — local-first vs cloud-ready planning and business context
 
-- [[Local‐vs‐Cloud‐App‐Development]] — local-first vs cloud-ready planning, requirements, and business context
+### Design and Experience
+- [[App-Design]] — usability, workflow, and design concepts
+- [[Conversation-Design]] — messaging, prompts, and user interaction flow
+- [[Wireframes-and-Screens]] — layouts, screens, and navigation planning
 
----
+### Technical Planning
+- [[Architecture-and-Infrastructure]] — architecture, storage, and implementation strategy
 
-## Design
-
-These pages explain how the app is structured from a user and interface perspective:
-
-- [[App-Design]] — app design concepts, usability, and development context
-- [[Conversation-Design]] — communication flow, interaction patterns, and app messaging
-- [[Wireframes-and-Screens]] — planned screens, layout ideas, and navigation flow
-
----
-
-## Technical Build
-
-These pages describe how the app is intended to be implemented:
-
-- [[Architecture-and-Infrastructure]] — architecture, storage, infrastructure, and technical planning
+### Support
+- [[References]] — APA citations and source material
+- [[Feedback]] — notes, revisions, and project feedback
 
 ---
 
-## Support and Documentation
+## Suggested Reading Path
 
-These pages provide supporting information for the project:
+For the best understanding of the project, review the Wiki in this order:
 
-- [[References]] — APA-style references and source material
-- [[Feedback]] — notes, comments, and project feedback
+- [[Project-Overview]]
+- [[Project-Outline]]
+- [[Local-vs-Cloud-App-Development]]
+- [[App-Design]]
+- [[Wireframes-and-Screens]]
+- [[Architecture-and-Infrastructure]]
 
 ---
 
-## Repository
-
-Project code and development work can be found here:
+## Project Repository
 
 - [GearCheckApp – First Attempt](https://github.com/nathanaelklimis-netizen/GearCheckApp)
 
 ---
 
-## Suggested Reading Order
-
-If you want to review the project in a logical sequence, use this order:
-
-1. [[Project-Overview]]
-2. [[Project-Outline]]
-3. [[Local‐vs‐Cloud‐App‐Development]]
-4. [[App-Design]]
-5. [[Wireframes-and-Screens]]
-6. [[Architecture-and-Infrastructure]]
-
----
-
 ## About This Wiki
 
-This Wiki is used to organize the planning, design, and technical documentation for the GearCheck Android application.  
-It also serves as a place to connect course concepts to the project’s real-world development process.
+This Wiki connects course concepts to the real planning and development of GearCheck.  
+It is intended to document both the **design thinking** and the **technical direction** of the project.
