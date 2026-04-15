@@ -9,7 +9,7 @@ Welcome to the GearCheck project Wiki. GearCheck is an Android application desig
 
 ## Strategy
 
-- [[Local-vs-Cloud-App-Development]]
+- [[Local‐vs‐Cloud‐App‐Development]]
 
 ## Design
 
