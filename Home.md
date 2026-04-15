@@ -70,7 +70,7 @@ If you want to review the project in a logical sequence, use this order:
 
 1. [[Project-Overview]]
 2. [[Project-Outline]]
-3. [[Local-vs-Cloud-App-Development]]
+3. [[Local‐vs‐Cloud‐App‐Development]]
 4. [[App-Design]]
 5. [[Wireframes-and-Screens]]
 6. [[Architecture-and-Infrastructure]]
