@@ -5,6 +5,9 @@
 - [[Project-Overview]]
 - [[Project-Outline]]
 
+**Strategy**
+- [[Local-vs-Cloud-App-Development]]
+
 **Design**
 - [[App-Design]]
 - [[Conversation-Design]]
