@@ -25,7 +25,7 @@ If you are new to the project, begin with these pages:
 
 These pages explain the app’s broader direction and decision-making context:
 
-- [[Local-vs-Cloud-App-Development]] — local-first vs cloud-ready planning, requirements, and business context
+- [[Local‐vs‐Cloud‐App‐Development]] — local-first vs cloud-ready planning, requirements, and business context
 
 ---
 
