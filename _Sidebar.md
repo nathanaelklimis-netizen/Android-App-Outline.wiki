@@ -6,7 +6,7 @@
 - [[Project-Outline]]
 
 **Strategy**
-- [[Local-vs-Cloud-App-Development]]
+- [Local vs Cloud App Development](https://github.com/nathanaelklimis-netizen/Android-App-Outline/wiki/Local-vs-Cloud-App-Development)
 
 **Design**
 - [[App-Design]]
