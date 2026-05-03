@@ -3,7 +3,7 @@
 **Start Here**
 - [[Home]]
 - [[Project-Overview]]
-- [[Project-Outline]]
+- [[GearCheck-Final-Outline-Report]] — formal outline report for course submission
 
 **Strategy**
 - [Local vs Cloud App Development](https://github.com/nathanaelklimis-netizen/Android-App-Outline/wiki/Local-vs-Cloud-App-Development)
