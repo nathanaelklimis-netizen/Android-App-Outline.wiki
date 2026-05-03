@@ -1,48 +1,41 @@
-# Project Outline
+# GearCheck
+
+## Project Overview
+
+### Business Problem
+
+The business problem behind **GearCheck** is that military personnel, athletes, travelers, and professionals often forget or fail to verify critical gear before departure because they rely on memory, ad hoc lists, or disorganized notes. This can lead to wasted time, added costs, delays, and possible safety risks. GearCheck addresses this problem by turning gear readiness into a repeatable and trackable process instead of a last-minute mental checklist.
+
+### Innovation
+
+According to Hyman (2015), innovation is the process of translating an idea into a good or service that creates value. GearCheck represents an **extension innovation** because it takes the familiar idea of a packing or readiness checklist and extends it into a mobile-first, reusable, and customizable Android application. The value comes from making the process easier to manage, review, and repeat across different situations.
+
+### Goal
+
+The goal of GearCheck is to provide a scalable Android application that helps users organize gear, verify readiness, and store confirmation records through a clear and accessible mobile interface. The app is intended to reduce forgotten items, improve preparation time, and increase confidence before travel, training, work, or mission-related activities.
+
+## Project Outline
 
 This page summarizes the GearCheck project’s description, problem, platform, functionality, and planned screens.
-# TaskTrackr – Android App Project Outline
 
-## Project description
-This Android app is designed to help users efficiently manage their daily tasks and priorities. It provides a simple, mobile‑friendly interface where users can create, organize, and track tasks throughout the day. The goal for this term is to deliver a minimal viable product that demonstrates core task management features and a clean, usable design.
+### Project Description
 
-## Problem addressing
-Many users struggle to keep track of multiple responsibilities across work, school, and personal life using scattered notes, emails, and calendar reminders. This often leads to missed deadlines, forgotten tasks, and inefficient use of time. The app addresses this problem by centralizing tasks in one place, offering clear visibility into what needs to be done and when, and reducing the need to juggle multiple tools.
+GearCheck is an Android app designed to help users prepare for missions, travel, athletics, work assignments, or other events that require specific gear. The app provides a simple mobile interface where users can create checklists, organize important items, and verify readiness before departure. The goal for this term is to deliver a minimum viable product (MVP) that demonstrates core checklist management features, confirmation tracking, and a clean, usable design.
 
-## Platform
-The app will target Android smartphones as the primary platform. Development will be performed using **[MIT App Inventor / Android Studio with Kotlin]** as the main environment. The design will focus on modern Android UI patterns that are easy to navigate on small screens and usable in busy, real‑world contexts.
+### Problem Addressed
 
-## Front/Back end support
+Many users struggle to keep track of important gear using memory, paper lists, notes apps, or scattered reminders. This often leads to forgotten items, delays, extra expenses, and, in some cases, safety or mission risks. GearCheck addresses this problem by centralizing gear preparation in one place and giving users a structured way to review what they need and confirm that each item is packed or ready before leaving.
 
-### Front end
-The front end will consist of a set of Android screens that allow users to add, edit, view, and complete tasks. The interface will use simple forms, lists, and buttons to keep interactions clear and intuitive. Visual cues (such as icons and color changes) will highlight task status and priority to help users quickly scan what matters most.
+### Platform
 
-### Back end
-The back end will handle data storage and basic business logic. Task data will be stored using **[TinyDB / local storage / Firebase]**, and the app will manage operations such as creating, updating, and deleting tasks. If Firebase is used, it can also support user authentication and cloud‑based data access across devices, allowing users to keep their tasks in sync when they change phones or use multiple devices.
+The app will target **Android smartphones** as the primary platform. Development will be performed using **MIT App Inventor or Android Studio with Kotlin**, depending on the stage of development and project requirements. The design will focus on Android user interface patterns that are easy to navigate on small screens and usable in real-world situations.
 
-## Functionality
+## Front-End and Back-End Support
 
-### Core (MVP) features
-- Create new tasks with a title and optional description  
-- View a list of active and completed tasks  
-- Mark tasks as completed or reopen them  
-- Edit or delete existing tasks  
+### Front End
 
-### Stretch features (time permitting)
-- Add due dates and simple notifications or reminders  
-- Categorize tasks (work, school, personal) and filter by category  
-- Basic search within the task list  
-- Simple analytics (e.g., tasks completed per day)
+The front end will consist of Android screens that allow users to create gear lists, edit items, review checklist status, and confirm readiness. The interface will use simple forms, lists, and buttons so users can move through the checklist quickly and clearly. Visual indicators such as checkmarks, icons, and color changes will help users identify packed, missing, or incomplete items at a glance.
 
-## Design (wireframes)
-Planned screens include:
-- **Home screen**: Displays the current list of tasks, grouped by status or due date  
-- **Add/Edit task screen**: Allows users to enter or modify task details  
-- **Settings / About screen** (optional): Basic preferences and app information  
+### Back End
 
-Wireframes will illustrate the layout of these screens, including the placement of buttons, text inputs, and lists, as well as the navigation flow between them. These wireframes will guide the visual design and help ensure the app remains simple, clean, and easy to use.
-
-## GitHub usage
-This repository will store the project outline, design notes, and future implementation files.  
-- The **README** contains the high‑level outline and project goals.  
-- The **Wiki** will expand on requirements, user stories, and updated wireframes as the app evolves over the term.
+The back end will handle data storage and app logic. Gear list data may be stored using **TinyDB, local storage, Room, or Firebase**, 
