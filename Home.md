@@ -11,7 +11,7 @@ GearCheck is a mobile checklist app concept designed to help users avoid forgett
 If you are new to the project, begin with these pages:
 
 1. [[Project-Overview]]
-2. [[Project-Outline]]
+2. [[GearCheck-Final-Outline-Report]] — formal outline report for course submission
 3. [Local vs Cloud App Development](https://github.com/nathanaelklimis-netizen/Android-App-Outline/wiki/Local-vs-Cloud-App-Development)
 
 ---
