@@ -12,7 +12,7 @@ If you are new to the project, begin with these pages:
 
 1. [[Project-Overview]]
 2. [[Project-Outline]]
-3. [[Local-vs-Cloud-App-Development]]
+3. [Local vs Cloud App Development](https://github.com/nathanaelklimis-netizen/Android-App-Outline/wiki/Local-vs-Cloud-App-Development)
 
 ---
 
@@ -21,7 +21,7 @@ If you are new to the project, begin with these pages:
 ### Project Foundation
 - [[Project-Overview]] — app purpose, audience, and business value
 - [[Project-Outline]] — scope, features, and development direction
-- [[Local-vs-Cloud-App-Development]] — architecture strategy, tradeoffs, and business context
+- [Local vs Cloud App Development](https://github.com/nathanaelklimis-netizen/Android-App-Outline/wiki/Local-vs-Cloud-App-Development) — architecture strategy, tradeoffs, and business context
 
 ### Design and Experience
 - [[App-Design]] — usability, workflow, and interface principles
@@ -43,7 +43,7 @@ For the best understanding of the project, review the Wiki in this order:
 
 - [[Project-Overview]]
 - [[Project-Outline]]
-- [[Local-vs-Cloud-App-Development]]
+- [Local vs Cloud App Development](https://github.com/nathanaelklimis-netizen/Android-App-Outline/wiki/Local-vs-Cloud-App-Development)
 - [[App-Design]]
 - [[Wireframes-and-Screens]]
 - [[Architecture-and-Infrastructure]]
