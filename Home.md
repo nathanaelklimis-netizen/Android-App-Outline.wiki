@@ -8,28 +8,28 @@ GearCheck helps users avoid forgetting critical gear before departure by using s
 
 ## Quick Start
 
-If you are new to the project, begin here:
+If you are new to the project, begin with these pages:
 
 1. [[Project-Overview]]
 2. [[Project-Outline]]
-3. [[Local‐vs‐Cloud‐App‐Development]]
+3. [[Local-vs-Cloud-App-Development]]
 
 ---
 
 ## Explore the Wiki
 
 ### Project Foundation
-- [[Project-Overview]] — app purpose, audience, and value
-- [[Project-Outline]] — scope, features, and requirements
-- [[Local‐vs‐Cloud‐App‐Development]] — local-first vs cloud-ready planning and business context
+- [[Project-Overview]] — app purpose, audience, and business value
+- [[Project-Outline]] — scope, features, and development direction
+- [[Local-vs-Cloud-App-Development]] — architecture strategy, tradeoffs, and business context
 
 ### Design and Experience
-- [[App-Design]] — usability, workflow, and design concepts
-- [[Conversation-Design]] — messaging, prompts, and user interaction flow
-- [[Wireframes-and-Screens]] — layouts, screens, and navigation planning
+- [[App-Design]] — usability, workflow, and interface principles
+- [[Conversation-Design]] — prompts, messaging, and user interaction flow
+- [[Wireframes-and-Screens]] — screen layout, navigation, and visual planning
 
 ### Technical Planning
-- [[Architecture-and-Infrastructure]] — architecture, storage, and implementation strategy
+- [[Architecture-and-Infrastructure]] — storage, architecture, and implementation strategy
 
 ### Support
 - [[References]] — APA citations and source material
@@ -43,7 +43,7 @@ For the best understanding of the project, review the Wiki in this order:
 
 - [[Project-Overview]]
 - [[Project-Outline]]
-- [[Local‐vs‐Cloud‐App‐Development]]
+- [[Local-vs-Cloud-App-Development]]
 - [[App-Design]]
 - [[Wireframes-and-Screens]]
 - [[Architecture-and-Infrastructure]]
@@ -58,5 +58,4 @@ For the best understanding of the project, review the Wiki in this order:
 
 ## About This Wiki
 
-This Wiki connects course concepts to the real planning and development of GearCheck.  
-It is intended to document both the **design thinking** and the **technical direction** of the project.
+This Wiki documents how course concepts connect to the planning and development of GearCheck. It is intended to capture both the **design thinking** and the **technical direction** of the project as it evolves.
