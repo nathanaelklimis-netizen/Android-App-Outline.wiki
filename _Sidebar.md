@@ -6,7 +6,7 @@
 - [[Project-Outline]]
 
 **Strategy**
-- [[Local‐vs‐Cloud‐App‐Development]]
+- [[Local-vs-Cloud-App-Development]]
 
 **Design**
 - [[App-Design]]
