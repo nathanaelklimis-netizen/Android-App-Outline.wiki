@@ -1,41 +1,104 @@
-# GearCheck
+# GearCheck Final Outline Report
 
-## Project Overview
+## I. Project Description
 
-### Business Problem
+### A. Project Title
+GearCheck: An Android checklist application designed to help users avoid forgetting critical gear before departure.
 
-The business problem behind **GearCheck** is that military personnel, athletes, travelers, and professionals often forget or fail to verify critical gear before departure because they rely on memory, ad hoc lists, or disorganized notes. This can lead to wasted time, added costs, delays, and possible safety risks. GearCheck addresses this problem by turning gear readiness into a repeatable and trackable process instead of a last-minute mental checklist.
+### B. Purpose of the Project
+GearCheck is intended to help users organize, reuse, and complete checklists before leaving for work, travel, school, training, or outdoor activity.
 
-### Innovation
+### C. Target Users
+- Students
+- Travelers
+- Outdoor enthusiasts
+- Workers who depend on equipment
+- Users who need repeatable pre-departure checklists
 
-According to Hyman (2015), innovation is the process of translating an idea into a good or service that creates value. GearCheck represents an **extension innovation** because it takes the familiar idea of a packing or readiness checklist and extends it into a mobile-first, reusable, and customizable Android application. The value comes from making the process easier to manage, review, and repeat across different situations.
+## II. Problem Addressed
 
-### Goal
+### A. Core Problem
+Many users forget important items when preparing to leave, especially when relying on memory or rushing through preparation.
 
-The goal of GearCheck is to provide a scalable Android application that helps users organize gear, verify readiness, and store confirmation records through a clear and accessible mobile interface. The app is intended to reduce forgotten items, improve preparation time, and increase confidence before travel, training, work, or mission-related activities.
+### B. Impact of the Problem
+Forgetting gear can lead to delays, stress, added cost, inconvenience, and reduced readiness.
 
-## Project Outline
+### C. Proposed Solution
+GearCheck addresses this problem by providing structured, reusable, and easy-to-follow checklists that help users confirm that essential items are packed before departure.
 
-This page summarizes the GearCheck project’s description, problem, platform, functionality, and planned screens.
+## III. Platform
 
-### Project Description
+### A. Primary Platform
+Android mobile application.
 
-GearCheck is an Android app designed to help users prepare for missions, travel, athletics, work assignments, or other events that require specific gear. The app provides a simple mobile interface where users can create checklists, organize important items, and verify readiness before departure. The goal for this term is to deliver a minimum viable product (MVP) that demonstrates core checklist management features, confirmation tracking, and a clean, usable design.
+### B. Reason for Platform Selection
+- Mobile access supports on-the-go use.
+- Android devices are widely available.
+- Android supports both local data storage and future cloud-connected expansion.
 
-### Problem Addressed
+## IV. Front-End and Back-End Support
 
-Many users struggle to keep track of important gear using memory, paper lists, notes apps, or scattered reminders. This often leads to forgotten items, delays, extra expenses, and, in some cases, safety or mission risks. GearCheck addresses this problem by centralizing gear preparation in one place and giving users a structured way to review what they need and confirm that each item is packed or ready before leaving.
+### A. Front-End Support
+- Android user interface
+- Checklist creation screens
+- Saved checklist views
+- Reminder and review workflow
+- Simple mobile navigation
 
-### Platform
+### B. Back-End Support
+- Local data storage for checklist persistence
+- Repository-based data management
+- Future cloud-ready support for synchronization and backup
 
-The app will target **Android smartphones** as the primary platform. Development will be performed using **MIT App Inventor or Android Studio with Kotlin**, depending on the stage of development and project requirements. The design will focus on Android user interface patterns that are easy to navigate on small screens and usable in real-world situations.
+## V. Functionality
 
-## Front-End and Back-End Support
+### A. Core Features
+- Create checklists
+- Add gear items
+- Edit and delete items
+- Save reusable checklist templates
+- Mark items as complete
+- Review checklist progress before departure
 
-### Front End
+### B. Future Features
+- Notifications and reminders
+- Cloud synchronization
+- Shared lists
+- Checklist history
 
-The front end will consist of Android screens that allow users to create gear lists, edit items, review checklist status, and confirm readiness. The interface will use simple forms, lists, and buttons so users can move through the checklist quickly and clearly. Visual indicators such as checkmarks, icons, and color changes will help users identify packed, missing, or incomplete items at a glance.
+## VI. Design
 
-### Back End
+### A. Design Goals
+- Simple navigation
+- Fast checklist entry
+- Clear item visibility
+- Low-friction user interaction
 
-The back end will handle data storage and app logic. Gear list data may be stored using **TinyDB, local storage, Room, or Firebase**, 
+### B. Wireframes
+The design plan includes wireframes for:
+- Home screen
+- Checklist list screen
+- Checklist detail screen
+- Add/edit item screen
+- Completion or review screen
+
+### C. User Experience Considerations
+The interface should reduce cognitive load and support quick review, especially when users are in a hurry.
+
+## VII. Development Context
+
+### A. Business Understanding
+Understanding the business problem is important because the app must solve a real user need rather than simply demonstrate technical features.
+
+### B. App Ecosystem Context
+GearCheck fits within the productivity and utility app ecosystem by focusing on reliability, simplicity, and practical checklist management.
+
+### C. Local vs. Cloud Strategy
+A local-first design improves speed, reliability, and offline usability, while a cloud-ready model allows future synchronization, backup, and cross-device expansion.
+
+## VIII. Project Goals for the Term
+- Complete formal app planning
+- Finalize design direction
+- Document app architecture
+- Organize project materials in GitHub
+- Prepare for prototype or implementation work
